@@ -1,0 +1,31 @@
+{
+  "collectors" : [ {
+    "name" : "zhihu",
+    "cron" : "0 0 9 * * *",
+    "enabled" : true,
+    "limit" : 10,
+    "lastPushTime" : "05-15 13:17",
+    "lastPushStatus" : "success"
+  }, {
+    "name" : "weibo",
+    "cron" : "0 0 9 * * *",
+    "enabled" : true,
+    "limit" : 10,
+    "lastPushTime" : "05-15 17:42",
+    "lastPushStatus" : "success"
+  }, {
+    "name" : "hackernews",
+    "cron" : "0 0 9 * * *",
+    "enabled" : true,
+    "limit" : 10,
+    "lastPushTime" : "05-15 17:42",
+    "lastPushStatus" : "success"
+  }, {
+    "name" : "twitter",
+    "cron" : "0 0 10 * * *",
+    "enabled" : false,
+    "limit" : 10,
+    "lastPushTime" : null,
+    "lastPushStatus" : null
+  } ]
+}

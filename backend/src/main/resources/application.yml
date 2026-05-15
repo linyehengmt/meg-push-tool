@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+pushplus:
+  token: 83c158ba1e414b1d99e471ed806ecda4
+
+logging:
+  level:
+    com.megpush: DEBUG
+
+config:
+  file: config.json
